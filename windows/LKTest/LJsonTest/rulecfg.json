@@ -1,0 +1,156 @@
+{
+   "dll" : {
+      "ruleclass" : "模块",
+      "rulelist" : [
+         {
+            "condition" : [
+               {
+                  "checkname" : "文件路径",
+                  "checkvalue" : "C:\\Windows\\theme.dll",
+                  "matchmode" : "等于"
+               },
+               {
+                  "checkname" : "文件路径",
+                  "checkvalue" : "C:\\Windows\\System32\\theme.dll",
+                  "matchmode" : "等于"
+               },
+               {
+                  "checkname" : "文件路径",
+                  "checkvalue" : "%temp%\\C:\\Windows\\System32\\theme.dll",
+                  "matchmode" : "等于"
+               }
+            ],
+            "doaction" : "禁止加载",
+            "ebable" : "1",
+            "relation" : "并且",
+            "ruleid" : "100106",
+            "rulename" : "DLL规则1"
+         },
+         {
+            "condition" : [
+               {
+                  "checkname" : "文件名称",
+                  "checkvalue" : "wintask.dll",
+                  "matchmode" : "等于"
+               },
+               {
+                  "checkname" : "文件哈希",
+                  "checkvalue" : "109A2A9",
+                  "matchmode" : "等于"
+               }
+            ],
+            "doaction" : "禁止加载",
+            "enable" : "1",
+            "relation" : "或者",
+            "ruleid" : "100109",
+            "rulename" : "DLL规则2"
+         }
+      ]
+   },
+   "driver" : {
+      "ruleclass" : "驱动"
+   },
+   "file" : {
+      "ruleclass" : "文件",
+      "rulelist" : [
+         {
+            "condition" : [
+               {
+                  "checkname" : "文件名称",
+                  "checkvalue" : "C:\\Windows\\winlogin.exe",
+                  "matchmode" : "等于"
+               },
+               {
+                  "checkname" : "文件大小",
+                  "checkvalue" : "4779008",
+                  "matchmode" : "等于"
+               }
+            ],
+            "doaction" : "禁止读写",
+            "relation" : "或者",
+            "ruleid" : "100712",
+            "rulename" : "文件规则1"
+         },
+         {
+            "condition" : [
+               {
+                  "MacthMode" : "包含",
+                  "checkname" : "文件名称",
+                  "checkvalue" : "CometAssistant"
+               },
+               {
+                  "checkname" : "文件描述",
+                  "checkvalue" : "CometAssistant",
+                  "matchmode" : "包含"
+               }
+            ],
+            "doaction" : "自动删除",
+            "relation" : "并且",
+            "ruleid" : "100712",
+            "rulename" : "文件规则2"
+         }
+      ]
+   },
+   "inject" : {
+      "ruleclass" : "注入"
+   },
+   "network" : {
+      "ruleclass" : "网络",
+      "rulelist" : [
+         {
+            "condition" : [
+               {
+                  "checkname" : "IP",
+                  "checkvalue" : "201.69.116.97",
+                  "matchmode" : "等于"
+               },
+               {
+                  "checkname" : "端口",
+                  "checkvalue" : "201.69.116.97",
+                  "matchmode" : "等于"
+               }
+            ],
+            "doaction" : "禁止访问",
+            "enable" : "1",
+            "relation" : "并且",
+            "ruleid" : "100037",
+            "rulename" : "禁止游戏退弹"
+         },
+         {
+            "condition" : [
+               {
+                  "checkname" : "URL",
+                  "checkvalue" : "www.7k.cn/web/app/getAppInfo?id=1001",
+                  "matchmode" : "等于"
+               },
+               {
+                  "checkname" : "URL",
+                  "checkvalue" : "www.7k.cn/web/app/getAppInfo?id=1002",
+                  "matchmode" : "等于"
+               }
+            ],
+            "doaction" : "URL跳转",
+            "enable" : "1",
+            "relation" : "或者",
+            "ruleid" : "100119",
+            "rulename" : "禁止恶意网站",
+            "URL" : "http://www.4399.com/flash/18012.htm"
+         }
+      ]
+   },
+   "process" : {
+      "ruleclass" : "进程"
+   },
+   "regedit" : {
+      "ruleclass" : "注册表"
+   },
+   "server" : {
+      "ruleclass" : "服务"
+   },
+   "whitelist" : {
+      "ruleclass" : ""
+   },
+   "window" : {
+      "ruleclass" : "窗口"
+   }
+}

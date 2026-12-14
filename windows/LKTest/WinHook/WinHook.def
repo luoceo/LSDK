@@ -1,0 +1,10 @@
+﻿LIBRARY "WinHook"
+
+EXPORTS
+
+
+SetInlineHook   @1
+SetPeHook       @2
+GetDllProcAddr  @3
+EnablePrivilege @4
+LInlineWSARecv  @5

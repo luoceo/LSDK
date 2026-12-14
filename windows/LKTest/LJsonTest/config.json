@@ -1,0 +1,80 @@
+
+{
+
+  "Config":{
+  
+       "Name":"",
+       "Version":"",
+       "Description":"",
+       "DefualtDir":"",
+       "Icon":""
+    },
+   
+   "Evn":[],
+   
+   "Reg":[
+   
+       {
+          "RootKey":"",
+          "SubKey":"",
+          "Name":"",
+          "Type":"",
+          "Value":""
+       }
+   
+   ],
+       
+   "FileList":[
+        
+        {
+           "Name":"D:\\123456789.txt",
+           "Type":"",
+           "Zip":"",
+           "Path":""
+          
+        }
+   
+   
+   ],
+   
+   "Service":[
+      
+        {
+           "Name":",}",
+           "Start":"",
+           "Type":"",
+           "ImagePath":"",
+           "Depend":"",
+           "Description":"",
+           "ObjectName":"",
+           "ErroControl":"",
+        }
+   
+     
+    ],
+      
+   "Exe":[
+   
+      "ImagePath",
+	  "[",
+	  "}",
+	  "]",
+	  "{",
+
+   ],   
+
+   "NetWork":[
+   
+       {
+          "Type":"",
+          "SrvAddr":"",
+          "SrvPort":1006,
+          "Params":"",
+          "CallBack":""
+       
+       }
+   
+   
+   ]
+
+}
